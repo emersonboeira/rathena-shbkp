@@ -64,10 +64,10 @@ echo "Compacting the current date backup:"
 cd "$BACKUP_DIR"
 tar -czvf "$CURRENT_DATE.tar.gz" "$CURRENT_DATE"
 sleep 0.5
-echo "Full path of the compacted backup file: $BACKUP_DIR/$CURRENT_DATE.tar.gz"
 
 # Cleaning files:
 echo "Cleaning the temp files!"
 rm -r $CURRENT_DATE
+echo "Full path of the compacted backup file: $BACKUP_DIR$CURRENT_DATE.tar.gz"
 
 echo "############# FINISHED BFRO BACKUP PROCEDURE #############"
