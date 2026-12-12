@@ -6,7 +6,7 @@ Clone this repo to your server:
 
 ```git clone https://github.com/emersonboeira/rathena-shbkp.git```
 
-**TIP**: To add your own name to the destination backup project folder you can run:
+**TIP**: To add a custom name to the destination backup project folder you can run:
 
 ```git clone https://github.com/emersonboeira/rathena-shbkp.git Custom_Folder/```
 
@@ -18,11 +18,11 @@ Copy the config_backup_template.conf as config_backup.conf:
 
 ```cp config_backup_template.conf config_backup.conf```
 
-**IMPORTANT:** Update the information on the ```config_backup.conf``` file according to your server information. To do so, open the ```config_backup.conf``` file with nano and change it:
+**IMPORTANT:** Update the information on the ```config_backup.conf``` file according to your server information. Open the ```config_backup.conf``` file with ```nano``` and update it:
 
-```nano config_backup_conf```
+```nano config_backup.conf```
 
-After updating the information on the config file, exit nano with ```CRTL+X```, then press ```Y``` to save the data, and then ```ENTER``` to confirm saving the file.
+After updating the information with ```nano```, exit it by pressing ```CRTL+X```, then press ```Y``` to save the changes, and then ```ENTER``` to confirm it.
 
 # Config_Backup File Information:
 **BACKUP_DIR** -> Folder or directory where the data will be saved.
