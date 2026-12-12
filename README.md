@@ -18,7 +18,11 @@ Copy the config_backup_template.conf as config_backup.conf:
 
 ```cp config_backup_template.conf config_backup.conf```
 
-**IMPORTANT:** Update the information on the ```config_backup.conf``` file according to your server information.
+**IMPORTANT:** Update the information on the ```config_backup.conf``` file according to your server information. To do so, open the ```config_backup.conf``` file with nano and change it:
+
+```nano config_backup_conf```
+
+After updating the information on the config file, exit nano with ```CRTL+X```, then press ```Y``` to save the data, and then ```ENTER``` to confirm saving the file.
 
 # Config_Backup File Information:
 **BACKUP_DIR** -> Folder or directory where the data will be saved.
