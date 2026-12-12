@@ -6,6 +6,10 @@ Clone this repo to your server:
 
 ```git clone https://github.com/emersonboeira/rathena-shbkp.git```
 
+**TIP**: To add your own name to the destination backup project folder you can run:
+
+```git clone https://github.com/emersonboeira/rathena-shbkp.git Custom_Fsolder/```
+
 May be necessary to change the script permission to allow it to run:
 
 ```chmod +x backup_server.sh```
